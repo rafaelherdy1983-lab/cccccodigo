@@ -1,0 +1,9 @@
+frase = input("digite uma frase: ")
+
+# remove espaços
+
+frase_sem_espaco = frase.replace(" ", "")
+
+quantidade = len(frase_sem_espaco)
+
+print("a frese tem", quantidade, "letras sem contar os espaços.")
